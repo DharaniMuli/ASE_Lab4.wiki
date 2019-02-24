@@ -31,7 +31,7 @@ Step -1: We make sure all the pre-requisites are ready before start of the proje
 2.	Create 3 pages under the project using command : ionic g page login i.e; Register, Login , Homepage
 
 Step-3: Using HTML5 element “localStorage” we are fetching data of the form and storing locally
-
+https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/1.png
 
 Step-4: We have integrated with “ http://gender-api.com/get?name“  AI API for Gender detection by name with a accuracy 
 
