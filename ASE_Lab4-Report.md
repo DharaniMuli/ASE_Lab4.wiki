@@ -31,13 +31,22 @@ Step -1: We make sure all the pre-requisites are ready before start of the proje
 2.	Create 3 pages under the project using command : ionic g page login i.e; Register, Login , Homepage
 
 Step-3: Using HTML5 element “localStorage” we are fetching data of the form and storing locally
-https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/1.png
+
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/1.png)
 
 Step-4: We have integrated with “ http://gender-api.com/get?name“  AI API for Gender detection by name with a accuracy 
 
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/2.png)
+
 Step-5:  We have integrated with “https://core-anywhere.herouapp.com“  AI API for emotion analysis with the given text.
 
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/3.png)
+
 Step-6: Written unit test cases for login module
+
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/4.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/5.png)
 
 Unit Test Cases:
 
@@ -48,9 +57,17 @@ Unit Test Cases:
 Unit Testing using Karma:
 Command used to test ionic application using karma is : ng test
 
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/6.png)
 
 UI Screens (Inputs/Outputs):
 
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/7.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/8.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/9.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/10.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/11.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/12.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab4/master/IonicMashup/Screenshots/13.png)
 Issues/Limitations:
 We have faced few issues with Ionic 4 as that is still in beta phase.
 
