@@ -53,6 +53,7 @@ UI Screens (Inputs/Outputs):
 
 Issues/Limitations:
 We have faced few issues with Ionic 4 as that is still in beta phase.
+
 Conclusion:
 This Lab assignment helped us gain knowledge on Ionic and build applications on the same which helps to build mobile and web applications using web technologies. Furthermore we have also learn how to write testcases and do unit testing in Karma.
 
